@@ -1,3 +1,5 @@
+#  BY PIERRE YVAN NKOMO EBENGUE  : class Plastic_Window
+
 
 #include <iostream>
 #include <vector>
